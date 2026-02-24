@@ -11,6 +11,7 @@ $revenue = $revRow['s'];
 <!doctype html>
 <html>
 <head>
+  <link rel="stylesheet" href="/assessment_beginner/style.css">
   <meta charset="utf-8">
   <title>Dashboard</title>
 </head>
