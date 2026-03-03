@@ -4,8 +4,9 @@ $result = mysqli_query($conn, "SELECT * FROM services ORDER BY service_id DESC")
 ?>
 <!doctype html>
 <html>
-    <link rel="stylesheet" href="../style.css">
-<head><meta charset="utf-8"><title>Services</title></head>
+<head><meta charset="utf-8"><title>Services</title>
+<link rel="stylesheet" href="../style.css">
+</head>
 <body>
 <?php include "../nav.php"; ?>
  

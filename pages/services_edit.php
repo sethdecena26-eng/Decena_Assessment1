@@ -22,7 +22,8 @@ if (isset($_POST['update'])) {
 <!doctype html>
 <html>
     <link rel="stylesheet" href="../style.css">
-<head><meta charset="utf-8"><title>Edit Service</title></head>
+<head><meta charset="utf-8"><title>Edit Service</title>
+<link rel="stylesheet" href="../style.css"></head>
 <body>
 <?php include "../nav.php"; ?>
   

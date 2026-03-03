@@ -1,9 +1,21 @@
+ 
+<?php
+session_start();
+ 
+// If not logged in, redirect to login
+if (!isset($_SESSION['username'])) {
+    header("Location: login.php");
+    exit();
+}
+ 
+ ?>
 <?php
 include "db.php";
 
 $clients = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS c FROM clients"))['c'];
 $services = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS c FROM services"))['c'];
 $bookings = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS c FROM bookings"))['c'];
+
 
 $revRow = mysqli_fetch_assoc(mysqli_query($conn, "SELECT IFNULL(SUM(amount_paid),0) AS s FROM payments"));
 $revenue = $revRow['s'];
@@ -19,6 +31,8 @@ $revenue = $revRow['s'];
 <?php include "nav.php"; ?>
 
 <h2>Dashboard</h2>
+ 
+<h2>Welcome, <?php echo $_SESSION['username']; ?>!</h2>
 
 <ul>
   <li>Total Clients: <b><?php echo $clients; ?></b></li>
